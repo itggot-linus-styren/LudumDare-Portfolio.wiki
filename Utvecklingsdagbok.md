@@ -8,3 +8,12 @@
   * Utmaningen var att komma på en idé, jag valde den här idén för då tycker jag att det är kul.
 * Vad är nästa delmål?
   * Jag ska göra klart målgruppsanalys, stilguide och skisser
+
+## 2017-05-05
+* Vad du ändrat/lagt till
+  * Skrivt klart målgruppsnalys
+  * Gjort färdig skisser för desktop, tablet och mobil
+* Vad stötte du på för problem/utmaningar?
+  * Utmaningen var att komma på vilka mål som målgrupperna hade och företagen hade.
+* Vad är nästa delmål?
+  * Skriva stilguide
