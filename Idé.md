@@ -13,3 +13,6 @@ En site där spelutvecklare och spelare kan samlas för att dela och spela indie
   * Puzzle: En sida fylld av spel från kategorin puzzle
 
 ## Revisioner
+
+Rev 1. ändringar:
+* Lägg till sökfält till startsida för att söka på speltitlar.
