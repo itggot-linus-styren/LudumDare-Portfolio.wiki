@@ -1,20 +1,22 @@
 ## 2017-04-28
 * Vad du ändrat/lagt till
-  * Lagt till idé till wiki
-  * Lagt till målgruppsanalys till wiki
-  * Lagt till stilguide till wiki
-  * Lagt till utvecklingsdagbok till wiki
+  * Lagt till idé till wiki.
+  * Lagt till målgruppsanalys till wiki.
+  * Lagt till stilguide till wiki.
+  * Lagt till utvecklingsdagbok till wiki.
 * Vad stötte du på för problem/utmaningar?
   * Utmaningen var att komma på en idé, jag valde den här idén för då tycker jag att det är kul.
 * Vad är nästa delmål?
-  * Jag ska göra klart målgruppsanalys, stilguide och skisser
+  * Jag ska göra klart målgruppsanalys, stilguide och skisser.
 
 ## 2017-05-05
 * Vad du ändrat/lagt till
-  * Skrivt klart målgruppsnalys
-  * Gjort färdig skisser för desktop, tablet och mobil
+  * Skrivt klart målgruppsnalys.
+  * Gjort färdig skisser för desktop, tablet och mobil.
 * Vad stötte du på för problem/utmaningar?
   * Utmaningen var att komma på vilka mål som målgrupperna hade och företagen hade.
+* Vad är nästa delmål?
+  * Skriva stilguide.
 
 ## 2017-05-08
 * Vad du ändrat/lagt till
@@ -23,4 +25,4 @@
 * Vad stötte du på för problem/utmaningar?
   * Det var svårt att veta vad som behövs vara med i stilguiden för att göra den tillräckligt omfattande för att någon annan ska kunna följa samma stil.
 * Vad är nästa delmål?
-  * Skriva stilguide
+  * Samma som förra målet; skriva stilguide.
