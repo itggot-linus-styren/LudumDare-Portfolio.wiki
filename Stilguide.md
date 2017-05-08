@@ -10,7 +10,7 @@ dis is how it looks
 # Färger
 ## Palett
 ### Primära färger
-rö
+
 ### Sekundära färger
 asda
 ### Bakgrunds färger
