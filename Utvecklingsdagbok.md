@@ -15,5 +15,12 @@
   * Gjort färdig skisser för desktop, tablet och mobil
 * Vad stötte du på för problem/utmaningar?
   * Utmaningen var att komma på vilka mål som målgrupperna hade och företagen hade.
+
+## 2017-05-08
+* Vad du ändrat/lagt till
+  * Påbörjat stilguide och skrivt klart rubriker att ha med
+  * Reviderat idén och skissen så att ett sökfält lagts till
+* Vad stötte du på för problem/utmaningar?
+  * Det var svårt att veta vad som behövs vara med i stilguiden för att göra den tillräckligt omfattande för att någon annan ska kunna följa samma stil.
 * Vad är nästa delmål?
   * Skriva stilguide
