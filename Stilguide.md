@@ -21,10 +21,6 @@ blå på ljusblå nää
 sjövklart
 # Knappar
 jodå
-# Etiketter
-antagligen
-# Tabeller
-kanske
 # Sökfält
 se bra ut
 # Sidnavigering
