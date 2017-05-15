@@ -26,3 +26,12 @@
   * Det var svårt att veta vad som behövs vara med i stilguiden för att göra den tillräckligt omfattande för att någon annan ska kunna följa samma stil.
 * Vad är nästa delmål?
   * Samma som förra målet; skriva stilguide.
+
+## 2017-05-15
+* Vad du ändrat/lagt till
+  * Lagt till Roboto typsnitt glyph bild
+  * Lagt till primary, secondary, background färgpaletter
+* Vad stötte du på för problem/utmaningar?
+  * Jag var tvungen att se till så färgerna var optimerade för människor med färgblindhet.
+* Vad är nästa delmål?
+  * Samma som förra målet; skriva stilguide.
