@@ -1,6 +1,7 @@
 # Typografi
 ## Typsnitt
-Roboto
+### Roboto
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/roboto_font.png?raw=true)
 ## Typsättning
 79 symboler som max på desktop
 ## Länkar
@@ -10,11 +11,11 @@ dis is how it looks
 # Färger
 ## Palett
 ### Primära färger
-
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/palette.png?raw=true)
 ### Sekundära färger
-asda
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/palette2.png?raw=true)
 ### Bakgrunds färger
-venne
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/palette3.png?raw=true)
 ## Text tillgänglighet
 blå på ljusblå nää
 # Rutnätssystem
