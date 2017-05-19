@@ -3,7 +3,7 @@
 ### Roboto
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/roboto_font.png?raw=true)
 ## Typsättning
-79 symboler som max på desktop
+För att maximera läsbarheten begränsas antal symboler på en rad till max 79 på desktop.
 ## Länkar
 besökt blå
 ## Listor
@@ -20,6 +20,7 @@ dis is how it looks
 Enligt WCAG 2.0 standarden ska innehåll vara tillgängliga för alla, oavsett synnedsättning eller enhet. För att nå upp till dessa kriterier ska text och interaktiva komponenter såsom knappar ha en färg kontrast förhållande på åtminstonde 5.5:1
 
 Följande färg kombinationer från paletterna ovan passerar dessa standarder.
+
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/text-accessibility.png?raw=true)
 # Rutnätssystem
 sjövklart
@@ -29,5 +30,3 @@ jodå
 se bra ut
 # Sidnavigering
 tabbar på desktop
-# Rubriker
-h1 sak
