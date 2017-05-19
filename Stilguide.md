@@ -17,7 +17,10 @@ dis is how it looks
 ### Bakgrunds färger
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/palette3.png?raw=true)
 ## Text tillgänglighet
-blå på ljusblå nää
+Enligt WCAG 2.0 standarden ska innehåll vara tillgängliga för alla, oavsett synnedsättning eller enhet. För att nå upp till dessa kriterier ska text och interaktiva komponenter såsom knappar ha en färg kontrast förhållande på åtminstonde 5.5:1
+
+Följande färg kombinationer från paletterna ovan passerar dessa standarder.
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/text-accessibility.png?raw=true)
 # Rutnätssystem
 sjövklart
 # Knappar
