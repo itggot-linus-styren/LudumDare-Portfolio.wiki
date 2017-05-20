@@ -3,7 +3,7 @@
 ### Roboto
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/roboto_font.png?raw=true)
 ## Typsättning
-För att maximera läsbarheten begränsas antal symboler på en rad till max 79 på desktop.
+För att maximera läsbarheten begränsas antal symboler på en rad till max 79 på desktop. Texten ska vara lätt att läsa för användaren och göra så att läsaren kan fokusera på det som står. Följande riktlinjer ger en förbättrad läsbarhet.
 ## Länkar
 besökt blå
 ## Listor
