@@ -59,4 +59,6 @@ Används för att hitta information snabbt om användaren vet vad de letar efter
 * Färgen för kanten nedanför sökfältet bör vara gray-lightest.
 * Färgen för tooltip texten bör vara primary.
 # Sidnavigering
-tabbar på desktop
+Följande färgtema och layout bör följas på desktop.
+
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/sidenavigation-desktop.png?raw=true)
