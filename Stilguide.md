@@ -37,9 +37,18 @@ Följande färg kombinationer från paletterna ovan passerar dessa standarder.
 
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/misc/text-accessibility.png?raw=true)
 # Rutnätssystem
-sjövklart
+För att strukturera sektioner av sidan och ge en mottaglig sida bör följande 12-kolumn rutnätssystem följas enligt standards.usa.gov
+
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/grid_guidelines.png?raw=true)
+Källa: standards.usa.gov
+
+Ett exempel på hur en sida kan delas upp med rutnätssystem visas nedanför.
+
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/gridexample.png?raw=true)
 # Knappar
-jodå
+De enda knapparna som behövs på sidan är en menyknapp (hamburgare ikon) och en tillbakaknapp (vänsterriktad pil ikon). Följande bild visar mått och stil som knapparna ska ha:
+
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/buttons.png?raw=true)
 # Sökfält
 se bra ut
 # Sidnavigering
