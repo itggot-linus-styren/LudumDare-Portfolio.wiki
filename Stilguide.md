@@ -50,6 +50,10 @@ De enda knapparna som behövs på sidan är en menyknapp (hamburgare ikon) och e
 
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/buttons.png?raw=true)
 # Sökfält
-se bra ut
+Används för att hitta information snabbt om användaren vet vad de letar efter, i detta fallet för att kunna söka efter speltitlar.
+
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/searchbar.png?raw=true)
+
+Färgen i bakgrunden bör vara en av de primära färgerna, i exemplet används primary-4 färgen.
 # Sidnavigering
 tabbar på desktop
