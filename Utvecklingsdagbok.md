@@ -35,3 +35,11 @@
   * Jag var tvungen att se till så färgerna var optimerade för människor med färgblindhet.
 * Vad är nästa delmål?
   * Samma som förra målet; skriva stilguide.
+
+## 2017-05-21
+* Vad du ändrat/lagt till
+  * Skrivit klart stilguide
+* Vad stötte du på för problem/utmaningar?
+  * Det var svårt att i förhand komma på den stil som ska appliceras på sidan.
+* Vad är nästa delmål?
+  * Implementera sid navigation för desktop, iPad samt iPhone.
