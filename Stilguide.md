@@ -54,9 +54,9 @@ Används för att hitta information snabbt om användaren vet vad de letar efter
 
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/searchbar.png?raw=true)
 
-* Färgen i bakgrunden bör vara en av de primära färgerna, i exemplet används primary-4 färgen.
-* Färgen för sök-ikonen och stäng-ikonen bör vara base.
+* Färgen i bakgrunden bör vara en av bakgrundsfärgerna, i exemplet används dark-gray. Notera att detta ska vara i en kontrast till förgrundsfärgerna så att alla kan se sökfältet.
+* Färgen för sök-ikonen och stäng-ikonen bör vara primary-2.
 * Färgen för kanten nedanför sökfältet bör vara gray-lightest.
-* Färgen för tooltip texten bör vara primary-2.
+* Färgen för tooltip texten bör vara primary.
 # Sidnavigering
 tabbar på desktop
