@@ -59,6 +59,27 @@ Används för att hitta information snabbt om användaren vet vad de letar efter
 * Färgen för kanten nedanför sökfältet bör vara gray-lightest.
 * Färgen för tooltip texten bör vara primary.
 # Sidnavigering
-Följande färgtema och layout bör följas på desktop.
+Följande färgtema och layout bör följas på desktop alltså 1920x1080. Tabbar används på desktop för att utnyttja ytan på bästa möjliga sätt.
 
 ![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/sidenavigation-desktop.png?raw=true)
+* Textfärgen för tabbar bör vara gray-lightest.
+* Bakgrundsfärgen för tabbar bör vara dark-gray.
+* Bakgrundsfärgen för innehåll bör vara gray-lightest.
+* Typografin för texten bör vara 24px Roboto Regular gray-lightest.
+
+Följande färgtema och layout bör följas på tablet. Sidan är optimerad för iPad 1024x768 i landscape mode. En persistent navigation drawer används för att ge en snabb tillgång till alla alternativ i menyn.
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/sidenavigation-tablet.png?raw=true)
+* Textfärgen för tabbar bör vara gray-lightest.
+* Bakgrundsfärgen för tabbar bör vara dark-gray.
+* Bakgrundsfärgen för innehåll bör vara gray-lightest.
+* Typografin för texten bör vara 24px Roboto Regular gray-lightest.
+* Navigation drawern bör vara 320px bred.
+
+Följande färgtema och layout bör följas på mobile. Sidan är optimerad för iPhone 6/7 375x667 i portrait mode. En temporary navigation drawer används för inte ta upp för mycket yta i onödan.
+![](https://github.com/itggot-linus-styren/LudumDare-Portfolio/blob/master/sidenavigation-mobile.png?raw=true)
+* Textfärgen för tabbar bör vara gray-lightest.
+* Bakgrundsfärgen för tabbar bör vara dark-gray.
+* Bakgrundsfärgen för innehåll bör vara gray-lightest.
+* Typografin för texten bör vara 24px Roboto Regular gray-lightest.
+* Avståndet mellan högerkant och navigation drawern bör vara 56px.
+* Det skuggade området till höger om navigation drawern bör vara svart med 50% genomskinlighet.
