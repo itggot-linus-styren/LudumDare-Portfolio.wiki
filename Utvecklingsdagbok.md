@@ -43,3 +43,12 @@
   * Det var svårt att i förhand komma på den stil som ska appliceras på sidan.
 * Vad är nästa delmål?
   * Implementera sid navigation för desktop, iPad samt iPhone.
+
+## 2017-05-22
+
+* Vad du ändrat/lagt till
+  * Implmenterat sid navigation för desktop och iPhone.
+* Vad stötte du på för problem/utmaningar?
+  * Det var jobbigt att hantera alla tre olika sid navigations metoder, men jag kunde återanvända mycket kod jag tidigare utvecklat.
+* Vad är nästa delmål?
+  * Implementera sid navigation för iPad.
