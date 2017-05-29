@@ -52,3 +52,15 @@
   * Det var jobbigt att hantera alla tre olika sid navigations metoder, men jag kunde återanvända mycket kod jag tidigare utvecklat.
 * Vad är nästa delmål?
   * Implementera sid navigation för iPad.
+
+## 2017-05-29
+
+* Vad du ändrat/lagt till
+  * Implmenterat sid navigation för samtliga platformar.
+  * Ändrat färger på tabbar och drawer.
+  * Lagt till ripple effect till tryck.
+  * Fixade layouten för spel cards under diverse kategorier.
+* Vad stötte du på för problem/utmaningar?
+  * Ripple effecten skulle bara verka på några knappar eller listelement och olika färger. Jag använde mig av en do_ripple class och en data-ripple_colour attribut för att lösa desa problem.
+* Vad är nästa delmål?
+  * Implementera spelartikel sida.
