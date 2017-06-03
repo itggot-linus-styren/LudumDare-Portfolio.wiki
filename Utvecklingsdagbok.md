@@ -64,3 +64,25 @@
   * Ripple effecten skulle bara verka på några knappar eller listelement och olika färger. Jag använde mig av en do_ripple class och en data-ripple_colour attribut för att lösa desa problem.
 * Vad är nästa delmål?
   * Implementera spelartikel sida.
+
+
+## 2017-06-02
+
+* Vad du ändrat/lagt till
+  * Lagt till spelartikel sida för samtliga enheter.
+* Vad stötte du på för problem/utmaningar?
+  * Det är svårt att få sidan att dynamiskt göra transitioner mellan artiklar och navigationssidan på samtliga platformar med olika layouts. Det blev lite spaghetti javascript kod, men det funkade någorlunda i slutet.
+* Vad är nästa delmål?
+  * Göra klart sidan; startsidan och tillbaka knapp.
+
+## 2017-06-03
+
+* Vad du ändrat/lagt till
+  * Lagt till tillbaka knapp 
+  * Fixat startsidan
+  * Möjlighet att klicka på spel miniatyrer nu.
+  * Eventuella bugfixar
+* Vad stötte du på för problem/utmaningar?
+  * Tillbaka knappen blev ett special fall eftersom artikeln och navigationssidan delar samma subsida, därför fick jag lägga till en overrideClick boolean som inte tog bort navigationssidan direkt efter du hade klickat på tillbaka knappen.
+* Vad är nästa delmål?
+  * Nu är jag klar med sidan!
